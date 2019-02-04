@@ -1,7 +1,7 @@
 # Planteamiento de hackeo de un robot aspirador Roomba
 **[Atención, artículo en estado de borrador]** <br><br>
 ![](http://i.imgur.com/02Y9Tl2.jpg)<br><br>
-Llegados a este punto, damos por supuesto que cualquier lector sabe qué es un Roomba. En caso de no ser así, o de no conocer toda la gama de modelos, recomendamos la lectura de este artículo con todos los modelos de Roomba: [robotsaspirador.es/comparativa-roomba/](http://robotsaspirador.es/comparativa-roomba/). <br><br>
+Llegados a este punto, damos por supuesto que cualquier lector sabe qué es un Roomba. En caso de no ser así, o de no conocer toda la gama de modelos, recomendamos la lectura de este artículo con todos los modelos de Roomba: [robotsalrescate.com/comparativa-roomba/](https://robotsalrescate.com/comparativa-roomba/). <br><br>
 Tal y como muestran nuestros compañeros, con un poco de conocimiento electrónico, un módulo bluetooth y algún elemento más han conseguido dotar de una mayor inteligencia a uno de los modelos de iRobot. ¿El fin? Que detecte cuando estamos o no en casa. De este modo si algún día coincide que estamos en casa en las horas que tenemos programada la Roomba para que trabaje ésta no lo hará. Sencillamente para evitar que el ruido del aspirador pueda molestarnos.<br><br>
 
 ¿Cómo se consigue? n hack que nos permitirá ganar un mayor control pues podremos gestionar cuando limpiar, que vuelva a la base, movimientos de ruedas, giros, estado de la batería y más, mucho más. Si tenéis una Roomba, ganas de "jugar" con ella y la electrónica se os da bien, estáis a un paso de conseguirlo. <br><br>
